@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VIP Countdown Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <section class="card" id="card">
+    <h1>Wali Timer Clock</h1>
+    <div class="ring" id="ring">
+      <div class="inner">
+        <div class="time" id="time">05:00</div>
+        <div class="status" id="status">Tayyar</div>
+      </div>
+    </div>
+    <label class="field">Minutes dalo yaha..
+      <input id="mins" type="number" min="0.1" step="any" value="5" inputmode="decimal">
+    </label>
+    <div class="presets">
+      <button data-m="1">1</button><button data-m="5">5</button>
+      <button data-m="10">10</button><button data-m="25">25</button>
+    </div>
+    <div class="actions">
+      <button class="go" id="start">Shroo kro g</button>
+      <button id="pause" disabled>Pause</button>
+      <button id="reset">Reset</button>
+    </div>
+    <button class="stop" id="stop" hidden>Alarm band karo</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
